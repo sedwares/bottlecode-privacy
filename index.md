@@ -1,6 +1,6 @@
 # BottleCode Daily — Privacy Policy
 
-*Last updated: July 5, 2026*
+*Last updated: July 6, 2026*
 
 BottleCode Daily does not collect, store, or transmit any personal data.
 
@@ -30,4 +30,4 @@ If this policy ever changes, the updated version will be posted at this page.
 
 ## Contact
 
-[sahinsedar@gmail.com]
+sahinsedar@gmail.com
